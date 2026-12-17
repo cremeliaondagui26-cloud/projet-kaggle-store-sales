@@ -2,3 +2,12 @@
 data/
 __pycache__/
 .ipynb_checkpoints/
+MyLittleMLLab/.pytest_cache/
+MyLittleMLLab/models/
+
+.pytest_cache/
+*.egg-info/
+~$*
+MyLittleMLLab/runs/
+MyLittleMLLab/submissions/
+backtest_predictions.csv
