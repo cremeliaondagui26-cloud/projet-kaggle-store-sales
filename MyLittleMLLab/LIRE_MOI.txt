@@ -1,0 +1,1 @@
+Ouvrir DEMARRER_J6.md. J5 utilise les CSV officiels de son laboratoire. J6 est une compétition au choix avec QUID et ne dépend pas de runs/J5. Lire le guide de la séance pour les chemins et le mode DEMO. Aucun git pull ni envoi automatique.
