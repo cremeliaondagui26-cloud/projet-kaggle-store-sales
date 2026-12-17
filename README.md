@@ -10,6 +10,7 @@ Démonstration locale pour les 54 magasins Favorita en Équateur. Un responsable
 | Besoin | Emplacement |
 |---|---|
 | Ouvrir le tableau de bord | [app.py](app.py) et [guide utilisateur](docs/GUIDE_UTILISATEUR.md) |
+| Comprendre les colonnes et les variables calculées | [Dictionnaire des données](docs/DICTIONNAIRE_DONNEES.md) |
 | Explorer les données | [Notebook unique](notebooks/EDA_Store_Sales.ipynb) et [analyse](reports/EDA.md) |
 | Comprendre le modèle | [Code](src/forecast.py), [explications](docs/EXPLICATION_CODE.md) et [décisions](docs/DECISIONS.md) |
 | Vérifier les mesures | [Résultats](reports/RESULTATS.md), [journal](reports/experiments/experiences.csv) et [tests](tests/test_project.py) |
