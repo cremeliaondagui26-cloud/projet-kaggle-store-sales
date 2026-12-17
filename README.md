@@ -21,6 +21,7 @@ Connectez-vous à [Kaggle](https://www.kaggle.com/competitions/store-sales-time-
 .\.venv\Scripts\python.exe -m src.distributions
 .\.venv\Scripts\python.exe -m src.train
 .\.venv\Scripts\python.exe -m src.report
+.\.venv\Scripts\python.exe -m src.journal
 .\.venv\Scripts\python.exe -m pytest -q
 .\.venv\Scripts\python.exe -m streamlit run app.py
 ```
@@ -28,6 +29,7 @@ Connectez-vous à [Kaggle](https://www.kaggle.com/competitions/store-sales-time-
 Après activation du bon environnement, la commande courte est `streamlit run app.py`. Ouvrir http://127.0.0.1:8501 et garder le terminal ouvert. Ctrl+C arrête le serveur. Relancer la préparation après un changement de données, puis redémarrer Streamlit. Le notebook facultatif notebooks/EDA_Store_Sales.ipynb reprend l’EDA sans ses sorties. Utiliser VS Code avec Jupyter et ipykernel ou l’environnement du kit. Le pipeline fonctionne sans notebook.
 
 ## Sorties et vérifications
+- [Journal des essais C3](MyLittleMLLab/runs/J6_competition/experiences.csv) et [journal QUID](MyLittleMLLab/runs/J6_competition/journal_QUID.json). Le script reconstitue la campagne initiale. Conserver une copie avant de relancer une expérience et noter les nouvelles hypothèses avant entraînement. Les interprétations rédigées pour cette campagne doivent être revues si les essais changent.
 - models/final.joblib contient le modèle ajusté à l’origine du 16 août. Charger exclusivement un modèle généré localement.
 - reports/scores.csv, fenetres.csv, erreurs.csv et figures/ sont recréés localement. Les temps dépendent du matériel. La sélection se fait avant lecture du test local.
 - submissions/submission.csv contient 28 512 prévisions dans l’ordre du gabarit. Aucun envoi automatique. **Aucun score Kaggle enregistré.**
