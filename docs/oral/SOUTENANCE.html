@@ -1,13 +1,266 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RetailForecast AI • ESEO</title>
-<style>body{margin:0;color:#122d40;font-family:system-ui;background:#f6faf8}section{display:none;box-sizing:border-box;min-height:100vh;padding:5vh 7vw}section.active{display:flex;flex-direction:column;justify-content:center}header,footer{font-weight:600;color:#07695e;font-size:clamp(14px,1.5vw,25px)}h1{font-size:clamp(30px,min(5vw,8vh),90px);line-height:1.1;margin:.5em 0}p{font-size:clamp(18px,2.4vw,48px);margin:.4em 0}strong{font-size:clamp(21px,3vw,60px);color:#006e61;display:block;margin:.5em 0}img{object-fit:contain;max-height:53vh;max-width:100%;margin:auto}footer{margin-top:3vh}button{background:none;color:inherit;border:1px solid;padding:.4em 1em;font-size:inherit;cursor:pointer}@media print{section,section.active{display:flex;flex-direction:column;justify-content:center;break-after:page}@page{size:landscape;margin:0}}</style><section class="active"><header>ESEO ANGERS &nbsp; / &nbsp; RETAILFORECAST AI &nbsp; / &nbsp; 1 sur 11</header><h1>Quelles journées préparer en priorité ?</h1><p>RetailForecast AI • Favorita, Équateur</p><strong>Anticiper les ventes pour mieux décider</strong><footer><button onclick="move(-1)" aria-label="Précédente">←</button> <button onclick="move(1)" aria-label="Suivante">→</button> &nbsp; Favorita • Kaggle Store Sales • Étude historique 2017</footer></section>
-<section class=""><header>ESEO ANGERS &nbsp; / &nbsp; RETAILFORECAST AI &nbsp; / &nbsp; 2 sur 11</header><h1>Le QUID fixe la règle de décision</h1><p>54 magasins × 33 familles × 16 jours</p><strong>28 512 ventes quotidiennes à prévoir</strong><footer><button onclick="move(-1)" aria-label="Précédente">←</button> <button onclick="move(1)" aria-label="Suivante">→</button> &nbsp; Favorita • Kaggle Store Sales • Étude historique 2017</footer></section>
-<section class=""><header>ESEO ANGERS &nbsp; / &nbsp; RETAILFORECAST AI &nbsp; / &nbsp; 3 sur 11</header><h1>Le dimanche concentre les ventes</h1><p>825 218 le dimanche contre 505 269 le jeudi</p><img alt="rythmes" src="../../reports/figures/rythmes.png"><footer><button onclick="move(-1)" aria-label="Précédente">←</button> <button onclick="move(1)" aria-label="Suivante">→</button> &nbsp; Favorita • Kaggle Store Sales • Étude historique 2017</footer></section>
-<section class=""><header>ESEO ANGERS &nbsp; / &nbsp; RETAILFORECAST AI &nbsp; / &nbsp; 4 sur 11</header><h1>Que savait-on la veille ?</h1><p>Les promotions sont planifiées. Les passages en caisse restent inconnus.</p><strong>Médiane avec promotion 373 • sans promotion 3</strong><footer><button onclick="move(-1)" aria-label="Précédente">←</button> <button onclick="move(1)" aria-label="Suivante">→</button> &nbsp; Favorita • Kaggle Store Sales • Étude historique 2017</footer></section>
-<section class=""><header>ESEO ANGERS &nbsp; / &nbsp; RETAILFORECAST AI &nbsp; / &nbsp; 5 sur 11</header><h1>Les 16 jours partagent le même historique</h1><p>Les mercredis 16 et 23 août utilisent le mercredi 9 août observé</p><strong>56 jours connus • profils sur 4 et 8 semaines</strong><footer><button onclick="move(-1)" aria-label="Précédente">←</button> <button onclick="move(1)" aria-label="Suivante">→</button> &nbsp; Favorita • Kaggle Store Sales • Étude historique 2017</footer></section>
-<section class=""><header>ESEO ANGERS &nbsp; / &nbsp; RETAILFORECAST AI &nbsp; / &nbsp; 6 sur 11</header><h1>Quatre périodes reproduisent la décision</h1><p>Départs le 13 juin, le 29 juin, le 15 juillet et le 31 juillet</p><strong>Trois validations, puis un contrôle local</strong><footer><button onclick="move(-1)" aria-label="Précédente">←</button> <button onclick="move(1)" aria-label="Suivante">→</button> &nbsp; Favorita • Kaggle Store Sales • Étude historique 2017</footer></section>
-<section class=""><header>ESEO ANGERS &nbsp; / &nbsp; RETAILFORECAST AI &nbsp; / &nbsp; 7 sur 11</header><h1>Les arbres améliorent la référence</h1><p>RMSLE moyenne des trois validations • plus bas est préférable</p><strong>Semaine 0,5208</strong><strong>Profil 8 semaines 0,4217</strong><strong>Ridge 1000 0,4095</strong><strong>Boost 15 feuilles 0,3943</strong><footer><button onclick="move(-1)" aria-label="Précédente">←</button> <button onclick="move(1)" aria-label="Suivante">→</button> &nbsp; Favorita • Kaggle Store Sales • Étude historique 2017</footer></section>
-<section class=""><header>ESEO ANGERS &nbsp; / &nbsp; RETAILFORECAST AI &nbsp; / &nbsp; 8 sur 11</header><h1>L’erreur baisse de 27,7 % au contrôle</h1><p>0,4463 pour le boosting contre 0,6170 pour la semaine répétée</p><img alt="scores" src="../../reports/figures/ventes.png"><footer><button onclick="move(-1)" aria-label="Précédente">←</button> <button onclick="move(1)" aria-label="Suivante">→</button> &nbsp; Favorita • Kaggle Store Sales • Étude historique 2017</footer></section>
-<section class=""><header>ESEO ANGERS &nbsp; / &nbsp; RETAILFORECAST AI &nbsp; / &nbsp; 9 sur 11</header><h1>Les fournitures scolaires restent difficiles</h1><p>RMSLE de 1,082 pour les fournitures scolaires</p><img alt="erreurs" src="../../reports/figures/family.png"><footer><button onclick="move(-1)" aria-label="Précédente">←</button> <button onclick="move(1)" aria-label="Suivante">→</button> &nbsp; Favorita • Kaggle Store Sales • Étude historique 2017</footer></section>
-<section class=""><header>ESEO ANGERS &nbsp; / &nbsp; RETAILFORECAST AI &nbsp; / &nbsp; 10 sur 11</header><h1>Démonstration au magasin 44</h1><p>BEVERAGES • 141 999 ventes prévues sur 16 jours</p><strong>26 août ≈ 12 113</strong><strong>27 août ≈ 12 113</strong><strong>19 août ≈ 11 351</strong><footer><button onclick="move(-1)" aria-label="Précédente">←</button> <button onclick="move(1)" aria-label="Suivante">→</button> &nbsp; Favorita • Kaggle Store Sales • Étude historique 2017</footer></section>
-<section class=""><header>ESEO ANGERS &nbsp; / &nbsp; RETAILFORECAST AI &nbsp; / &nbsp; 11 sur 11</header><h1>Une aide à la planification sous conditions</h1><p>Vérifier les pics avec le magasin avant toute commande</p><strong>Données récentes • stocks et délais • suivi des erreurs</strong><footer><button onclick="move(-1)" aria-label="Précédente">←</button> <button onclick="move(1)" aria-label="Suivante">→</button> &nbsp; Favorita • Kaggle Store Sales • Étude historique 2017</footer></section>
-<script>const pages=document.querySelectorAll('section');let i=0;function move(d){pages[i].classList.remove('active');i=Math.max(0,Math.min(pages.length-1,i+d));pages[i].classList.add('active')}document.onkeydown=e=>{if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1)}</script></html>
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RetailForecast AI — Claudia et Béatrice</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#112c44;--jade:#006d65;--ochre:#b64620;--line:#c8d7dc;--paper:#fbfbf6}
+body{margin:0;background:#0b2235;color:var(--ink);font-family:Arial,sans-serif;display:grid;place-items:center;min-height:100dvh}
+main{width:min(100vw,177.77778vh);container-type:inline-size}
+section{position:relative;display:none;aspect-ratio:16/9;background:var(--paper);padding:3cqw 5cqw 5.3cqw;font-size:1.9cqw;line-height:1.32}
+section.active{display:flex;flex-direction:column}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;font-size:1.12cqw}
+header{letter-spacing:.13em;color:var(--jade);font-weight:bold;text-transform:uppercase;padding-bottom:1.1cqw;border-bottom:1px solid var(--line)}
+footer{position:absolute;bottom:1.7cqw;left:5cqw;color:#476174}
+nav{position:absolute;right:4.7cqw;bottom:1.15cqw;gap:.8cqw}
+button,a{color:inherit;font:inherit;cursor:pointer}
+button{border:none;background:none;padding:.46em .62em;border-radius:.32em}
+button:hover,button:focus-visible{background:#00786b;color:#fff}
+button:disabled{opacity:.35}
+h1,h2,p,figure{margin:0}
+h1{font-size:3.55cqw;letter-spacing:-.043em;line-height:1.08;margin:2.1cqw 0 1.15cqw}
+h2{font-size:2cqw;line-height:1.15;margin-bottom:.75cqw}
+p{margin:.65em 0}
+b,h2{color:var(--jade)}
+.lead{font-size:1.85cqw;color:#38546a}
+.content{flex:1;display:flex;flex-direction:column;justify-content:center;gap:1.35cqw}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:4cqw;align-items:center}
+.wide{grid-template-columns:1.65fr 1fr}
+strong{display:block;color:var(--jade);font-size:4.8cqw;line-height:1.09;letter-spacing:-.045em}
+small,figcaption{display:block;font-size:1.42cqw;line-height:1.35;color:#415c70}
+.dark{background:var(--ink);color:white;--line:#416077;--jade:#79e3c9}
+.dark footer,.dark .lead,.dark small{color:#c1d9e3}
+.dark h1{font-size:6.7cqw}
+.dark .lead{font-size:2.45cqw}
+.rows>div{display:grid;grid-template-columns:25% 1fr;align-items:center;border-bottom:1px solid var(--line);padding:1.23cqw 0;gap:1cqw}
+.pie{border-radius:50%;width:var(--size,15cqw);aspect-ratio:1;flex-shrink:0;background:conic-gradient(var(--jade) var(--pct),#ef955b 0);print-color-adjust:exact}
+.key{display:flex;align-items:center;gap:2cqw}
+.key p{font-size:1.55cqw}
+.key b{display:block;font-size:2.55cqw;line-height:1.1}
+.key p:last-child b{color:var(--ochre)}
+.key p:before{content:'';display:inline-block;width:.72em;height:.72em;background:var(--jade);margin-right:.45em}
+.key p:last-child:before{background:#ef955b}
+table{width:100%;border-collapse:collapse;font-size:1.55cqw;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:.66cqw .8cqw}
+th{color:var(--jade)}
+td:first-child,th:first-child{text-align:left}
+tr.pick{background:#c9eee4;font-weight:bold}
+.matrix td{text-align:center;padding:1.04cqw .4cqw;border:2px solid var(--paper);font-weight:bold}
+.matrix th{font-size:1.21cqw;text-align:center;padding:.65cqw .1cqw}
+.matrix th:first-child{text-align:left}
+svg{display:block;width:100%;height:auto;font:16px Arial;overflow:visible}
+.bar{display:grid;grid-template-columns:12cqw 1fr 7cqw;gap:1.1cqw;align-items:center;font-size:1.55cqw;margin:1.2cqw 0}
+.bar i{background:#b3cbc9;height:1.85cqw}
+.bar:last-child i{background:var(--jade)}
+dialog{width:min(760px,94vw);max-height:85vh;border:0;border-radius:12px;padding:32px;font-size:20px;line-height:1.55;color:var(--ink)}
+dialog::backdrop{background:#051b32b8}
+dialog button{float:right}
+dialog h2{font-size:24px}
+@media print{@page{size:320mm 180mm;margin:0}body{display:block}main{width:100%}section,section.active{display:flex;flex-direction:column;break-after:page;print-color-adjust:exact}nav,dialog{display:none!important}}
+</style>
+<body>
+<main id="deck"></main>
+<dialog id="notes"><button onclick="notes.close()">Fermer ×</button><h2 id="speaker"></h2><div id="speech"></div></dialog>
+<script>
+const notesData=[
+  [
+    "Claudia · 30 s",
+    "Bonjour, nous sommes Claudia et Béatrice. Imaginez que nous sommes le 15 août 2017 au soir. Pour les deux prochains week-ends, un responsable de supermarché doit prévoir les réceptions. Quels jours doit-il surveiller en priorité ? Nous allons montrer comment nous avons étudié cette question sur les données de Favorita, puis ce que nous pouvons réellement recommander.",
+    "Pourquoi prévoir les ventes ? Elles aident à préparer le planning. Les quantités à commander dépendent aussi du stock."
+  ],
+  [
+    "Claudia · 45 s",
+    "Dans cette compétition Kaggle, nous prévoyons des volumes de ventes. Une ligne correspond à une date, un magasin et une famille de produits. Les boissons du magasin 44 forment donc une série à elles seules. En croisant 54 magasins et 33 familles, on obtient 1 782 séries. Multipliez ce nombre par les 16 dates du test et vous retrouvez nos 28 512 prévisions. Comme les produits peuvent être vendus au poids, on ne parle ni de chiffre d’affaires ni forcément de pièces.",
+    "Pourquoi une régression supervisée ? La cible est numérique et nous disposons d’exemples historiques avec la réponse."
+  ],
+  [
+    "Claudia · 1 min",
+    "Le QUID est notre charte. La question part d’une décision de planning. L’univers définit les couples déjà observés et les données dont nous disposons au départ. Notre indicateur est la RMSLE, utilisée par Kaggle. Plus sa valeur est faible, mieux c’est. Pour prendre la décision, nous comparons chaque candidat à une règle très simple, répéter la semaine dernière. Il faut gagner en moyenne et sur au moins deux périodes sur trois. Si plusieurs familles sont à moins de 0,002 du meilleur score, nous privilégions la plus simple. Ce seuil est une convention choisie pour notre projet.",
+    "Pourquoi plusieurs périodes ? Pour réduire le risque de privilégier une méthode qui aurait réussi sur une seule période particulière."
+  ],
+  [
+    "Claudia · 45 s",
+    "Le fichier train fournit les ventes et test les lignes à prévoir. Le gabarit de soumission impose les identifiants. Quatre autres fichiers décrivent les magasins, les transactions, les événements et les prix du pétrole. Regardez les deux camemberts. À gauche, une vente à zéro est enregistrée, donc nous la gardons. À droite, un prix absent est inconnu. Nous l’excluons du calcul des prix. Les quatre 25 décembre absents ne sont pas assimilés à des fermetures certaines.",
+    "Pourquoi le notebook indique-t-il aussi 32 % ? Les 31,3 % couvrent tout le train. Les 32 % concernent uniquement la période précédant la validation."
+  ],
+  [
+    "Claudia · 1 min",
+    "Sur le camembert, chaque part mesure la proportion de lignes dans une tranche de ventes. La moitié des lignes ne dépasse pas 11 alors que la moyenne atteint presque 358. Les grandes ventes tirent cette moyenne vers le haut. Nous gardons les pics et apprenons sur le logarithme de un plus les ventes. Avant validation, l’asymétrie passe de 7,48 à 0,42. À droite, les prix concernent le pétrole, seul prix fourni. Les deux concentrations reflètent notamment les cours plus élevés en 2013 et 2014. La boîte contient la moitié centrale des prix et son trait indique la médiane.",
+    "Pourquoi ajouter un ? Le logarithme de zéro est indéfini, alors que log(1 + 0) vaut zéro."
+  ],
+  [
+    "Claudia · 1 min",
+    "Nous regroupons les ventes, les promotions et les transactions par jour avant de joindre le prix du baril. Cela évite de répéter les tickets d’un magasin pour chaque famille. En vert les valeurs évoluent plutôt ensemble, en orange elles évoluent en sens contraire. À gauche, ventes et pétrole semblent fortement liés. À droite, nous retranchons à chaque mesure celle du même jour de la semaine précédente. La relation devient presque nulle, même sur les mêmes dates. La tendance des deux séries peut donc expliquer une partie du lien initial. Les transactions sont corrélées aux ventes, mais elles ne sont connues qu’après les achats.",
+    "Pourquoi conserver les promotions ? Le plan est fourni dans le test. En entreprise, il faudrait vérifier qu’il était effectivement connu à la date du calcul."
+  ],
+  [
+    "Claudia · 1 min",
+    "Le graphique porte sur les ventes du réseau avant le 13 juin 2017. On compare des moyennes par jour, car il y a cinq jours de semaine et deux jours de week-end. Nous passons de 565 408 à 789 583, soit 39,6 % de plus. L’autocorrélation mesure la ressemblance d’une série avec elle-même décalée. Elle atteint 0,843 à sept jours contre 0,764 à un jour. Cela nous incite à comparer les mêmes jours. Sur les quatre années complètes, décembre dépasse en moyenne de 35 % la référence annuelle. Une tendance de fond peut aussi jouer.",
+    "Comment obtenez-vous l’indice 135 ? Chaque décembre est rapporté à la moyenne des douze moyennes journalières mensuelles de son année, puis on moyenne les quatre indices en base 100."
+  ],
+  [
+    "Claudia · 1 min",
+    "Nous construisons 19 informations par ligne. Par exemple, pour prévoir un mercredi, nous regardons le dernier mercredi connu et les quatre ou huit mercredis précédant le départ. On ajoute le niveau récent, les zéros et la variabilité. Prenons le 30 août. Si nous utilisions les ventes du 23, nous donnerions une réponse future au modèle. Au soir du 15, le dernier mercredi observable reste le 9. Nous figeons ainsi les mêmes 56 jours d’historique pour tous les horizons. Le calendrier et les promotions prévues changent selon le jour à prédire.",
+    "Comment avez-vous contrôlé ce risque ? Un test change les ventes futures et vérifie que les entrées restent identiques. Il ne garantit pas la disponibilité réelle du programme promotionnel."
+  ],
+  [
+    "Claudia · 1 min",
+    "Le camembert décrit une seule fenêtre. Sept blocs de seize jours donnent 112 jours de cibles d’apprentissage. Nous évaluons ensuite les seize jours suivants. Voilà pourquoi 112 sur 128 donne 87,5 %. Les 56 jours sont le recul nécessaire pour calculer les variables de chaque bloc. Nous avançons ensuite de seize jours pour tous les magasins ensemble. Les trois premières périodes servent à choisir. La quatrième contrôle ce choix. Le test officiel n’a pas de ventes connues. Béatrice va maintenant vous montrer les méthodes comparées.",
+    "Le test local est-il totalement aveugle ? Il est réservé pour la sélection des modèles mais la première EDA avait déjà décrit tout l’historique."
+  ],
+  [
+    "Béatrice · 1 min 15",
+    "Nous avons d’abord répété une semaine. Pour prévoir seize jours, on répète sept jours deux fois et les deux premiers une troisième fois. Un pic exceptionnel risque alors de se répéter. Les profils saisonniers lissent les ventes de quatre ou huit jours comparables sur l’échelle logarithmique. Ensuite nous avons entraîné deux modèles différents. Ridge apprend des coefficients et pénalise les valeurs trop fortes. Le boosting construit une suite d’arbres. Chaque arbre corrige en partie les erreurs précédentes. Il peut par exemple distinguer une promotion selon le niveau de ventes habituel. Nous testons deux tailles d’arbre en conservant 80 étapes. Le nombre 15 correspond au maximum de feuilles par arbre.",
+    "Quelle différence avec le bagging ? Le bagging moyenne des arbres entraînés séparément. Le boosting les construit en séquence pour réduire les erreurs."
+  ],
+  [
+    "Béatrice · 45 s",
+    "Ce journal rassemble les sept configurations, chacune évaluée quatre fois. Les hypothèses ont été reformulées après les essais à partir des mesures enregistrées. Regardez les deux dernières lignes. Autoriser 31 feuilles au lieu de 15 n’améliore pas la moyenne de validation. Boost 15 gagne face à la semaine répétée sur les trois fenêtres et varie moins que Boost 31. Nous avons donc figé notre choix avant de comparer les résultats du contrôle local.",
+    "Avez-vous entraîné sept modèles différents ? Nous avons testé sept configurations de quatre approches, dont deux familles d’apprentissage automatique."
+  ],
+  [
+    "Béatrice · 1 min",
+    "Pour chaque ligne, nous comparons le logarithme de un plus le volume prévu à celui de un plus le volume réel. Nous élevons les écarts au carré, prenons leur moyenne puis la racine carrée. Un score de zéro serait parfait. Sur les trois validations, le score passe de 0,52076 à 0,39426. Cela donne une réduction de 24,3 %. Sur le test local, nous divisons 0,44629 par 0,61704 puis soustrayons le résultat à un. On obtient une baisse de 27,7 %. Nous ne pouvons pas en déduire une économie de 27,7 % sur les stocks.",
+    "Est-ce un taux de précision ? Non, nous mesurons la diminution relative d’une erreur logarithmique par rapport à une référence."
+  ],
+  [
+    "Béatrice · 1 min",
+    "Si nous choisissions Boost 31 en regardant le test, nous réutiliserions notre contrôle final pour sélectionner le modèle. Nous gardons donc Boost 15. Regardez les écarts autour du 1er août. Le modèle sous-estime le pic, puis surestime les ventes le 12 août. La courbe représente les totaux, alors que la RMSLE compare les lignes individuelles. Le biais moyen réel moins prévu est positif de 10,49 par ligne. Les erreurs se compensent parfois. Les fournitures scolaires méritent un contrôle particulier. Il faudrait vérifier le calendrier scolaire avant d’attribuer l’erreur à la rentrée.",
+    "Où se trompe-t-il le plus ? Le magasin 19, les fournitures scolaires et le 11 août arrivent en tête de trois classements distincts."
+  ],
+  [
+    "Béatrice · 2 min 30",
+    "0–25 s. Ouvrir le tableau de bord et préciser que la démonstration concerne août 2017. 25–50 s. Dans Exploration, choisir le magasin 44 et BEVERAGES. Montrer les week-ends. 50–95 s. Dans Prévisions, cliquer sur Générer les prévisions. Montrer le passage du 15 au 16 août et le total sur seize jours. Le modèle sauvegardé calcule les prévisions sans réentraînement. 95–120 s. Identifier les deux pics des 26 et 27 août et télécharger le CSV. 120–150 s. Dans Aide à la décision, proposer de vérifier les créneaux de réception. Si le serveur est indisponible, utiliser la courbe issue des prévisions sauvegardées.",
+    "Pourquoi la somme des points peut-elle différer légèrement du total ? Les volumes quotidiens affichés sont arrondis. Le total est calculé avant arrondi."
+  ],
+  [
+    "Béatrice · 1 min",
+    "Nos dates sont anciennes et les fenêtres de validation sont proches. Nous ne savons pas si le modèle serait performant à Noël. Une rupture peut limiter les ventes observées alors que la demande reste forte. Avant un pilote, nous demanderions les ventes récentes, les calendriers de promotions datés et les coûts des erreurs. Nous comparerions les résultats par rayon à la méthode actuelle du magasin. Si les comportements changent, l’erreur peut augmenter. Nous proposerions une réévaluation hebdomadaire et un contrôle humain si le gain disparaît sur deux périodes successives.",
+    "Le modèle est-il en production ? Non. Nous avons testé une démonstration historique. Le pilote reste à réaliser."
+  ],
+  [
+    "Béatrice · 30 s",
+    "Pour revenir à la décision du départ, nous conseillerions au responsable des boissons du magasin 44 de vérifier les réceptions des 26 et 27 août. Notre modèle améliore la référence sur le test local. Il aide à repérer les jours de vigilance. Le responsable doit ensuite confronter la prévision aux stocks et aux contraintes de livraison. Merci, nous sommes prêtes à répondre à vos questions.",
+    "Quelle suite donner au projet ? Tester plusieurs saisons et mesurer les coûts réels avec un magasin pilote."
+  ]
+];
+const ink='#112c44', jade='#006d65', orange='#b64620';
+const fmt=(n,d=1)=>n.toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});
+const grid=(a,b,wide=false)=>'<div class="grid '+(wide?'wide':'')+'"><div>'+a+'</div><div>'+b+'</div></div>';
+const rows=list=>'<div class="rows">'+list.map(([l,r])=>'<div><b>'+l+'</b><span>'+r+'</span></div>').join('')+'</div>';
+function pie(n,total,a,b,size=15){
+ const pct=100*n/total;
+ return `<div class="key"><div class="pie" aria-hidden="true" style="--pct:${pct}%;--size:${size}cqw"></div><div><p>${a}<b>${fmt(pct)} %</b></p><p>${b}<b>${fmt(100-pct)} %</b></p></div></div>`
+}
+function matrix(title,arr){
+ const keys=['Ventes','Promos','Tickets','Pétrole'];
+ return '<h2>'+title+'</h2><table class="matrix"><tr><th></th>'+keys.map(k=>'<th>'+k+'</th>').join('')+'</tr>'+arr.map((r,i)=>'<tr><th>'+keys[i]+'</th>'+r.map(v=>`<td style="background:rgba(${v<0?'192,68,31':'0,109,101'},${Math.abs(v)});color:${Math.abs(v)>.54?'white':ink}">${fmt(v,2)}</td>`).join('')+'</tr>').join('')+'</table>'
+}
+const label=(x,y,t,c=ink,anchor='middle')=>`<text x="${x}" y="${y}" text-anchor="${anchor}" fill="${c}">${t}</text>`;
+const svg=(title,body,h=265,w=540)=>`<svg role="img" aria-label="${title}" viewBox="0 0 ${w} ${h}">${body}</svg>`;
+function bars(vals,labs,max,hot=[],unit=''){
+ const dx=525/vals.length;
+ return svg(labs.join(', ')+' : '+vals.join(', '),vals.map((v,i)=>{
+ const x=8+dx*i,h=180*v/max,c=hot.includes(i)?orange:jade;
+ return `<rect x="${x+4}" y="${215-h}" width="${dx-8}" height="${h}" fill="${c}"/>`+label(x+dx/2,207-h,fmt(v,unit?1:0)+unit)+label(x+dx/2,241,labs[i])
+ }).join(''))
+}
+function oil(){
+ const n=[13,32,46,124,266,139,48,20,6,5,13,14,13,122,132,117,63,2];
+ const x=v=>35+(v-25)*5.35;
+ return svg('Distribution des 1 175 cours par tranches de cinq dollars et boîte à moustaches',
+ n.map((v,i)=>`<rect x="${x(25+i*5)}" y="${185-v*.54}" width="25" height="${v*.54}" fill="${jade}"><title>${25+5*i} à ${30+5*i} USD, ${v} jours</title></rect>`).join('')+
+ [25,35,45,55,65,75,85,95,105,115].map(v=>label(x(v),207,v)).join('')+
+ `<path d="M${x(26.19)} 238 H${x(110.62)}" stroke="${ink}" stroke-width="2"/><rect x="${x(46.405)}" y="224" width="${x(95.66)-x(46.405)}" height="28" fill="#b9e2d9" stroke="${jade}"/><path d="M${x(53.19)} 224v28" stroke="${ink}" stroke-width="4"/>`+
+ label(x(47.5),30,'22,6 %')+label(530,23,'Par tranches de 5 USD',ink,'end'))
+}
+function trend(arr,lab,low,high,ticks){
+ const x=i=>58+39*i, y=v=>250-212*(v-low)/(high-low)
+ return svg(lab,[low,(low+high)/2,high].map(v=>label(49,y(v)+5,fmt(v,0),ink,'end')+`<path d="M58 ${y(v)}h585" stroke="#91adb5" opacity=".55"/>`).join('')+
+ arr.map((series,k)=>`<polyline fill="none" stroke="${k?orange:jade}" stroke-width="4" points="${series.map((v,i)=>x(i)+','+y(v)).join(' ')}"/>`+series.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="4" fill="${k?orange:jade}"><title>${fmt(v,0)}</title></circle>`).join('')).join('')+ticks.map((v,i)=>label(x(i*5),280,v)).join(''),300,685)
+}
+function volumePie(){
+ const colors=['#173854','#38789a','#80bcc2','#00786d','#efa060','#b64620'];
+ const labels=['Zéro','Plus de 0 à 1','Plus de 1 à 10','Plus de 10 à 100','Plus de 100 à 1 000','Plus de 1 000'];
+ let end=0;
+ const values=[939130,115443,439355,536849,701512,268599].map(x=>100*x/3000888)
+ const stops=values.map((v,i)=>{const start=end;end+=v;return colors[i]+' '+start+'% '+end+'%'}).join(',');
+ return '<div class="key" style="height:20.81cqw"><div class="pie" style="background:conic-gradient('+stops+')"></div><div style="font-size:1.26cqw;line-height:2">'+labels.map((t,i)=>'<div><span style="color:'+colors[i]+'">■</span> '+t+' &nbsp; <b style="display:inline;font-size:inherit;color:inherit">'+fmt(values[i])+' %</b></div>').join('')+'</div></div>'
+}
+const deck=document.getElementById('deck')
+function slide(part,title,lead,body,source,dark=false){
+ let n=deck.children.length+1;
+ deck.insertAdjacentHTML('beforeend',`<section class="${dark?'dark':''}"><header><span>RetailForecast AI &nbsp; / &nbsp; ${part}</span><span>${String(n).padStart(2,'0')} / 16</span></header><h1>${title}</h1><div class="lead">${lead}</div><div class="content">${body}</div><footer>${source}</footer><nav><button onclick="openNotes()">Notes</button><button onclick="move(-1)" aria-label="Précédente" ${n==1?'disabled':''}>←</button><button onclick="move(1)" aria-label="Suivante" ${n==16?'disabled':''}>→</button></nav></section>`)
+}
+slide('ESEO Angers','RetailForecast AI','Anticiper les ventes pour mieux décider',
+'<strong>Quels jours faut-il préparer<br>en priorité ?</strong><p>Claudia et Béatrice</p>','Machine learning avancé / Étude historique en Équateur',true)
+slide('Contexte','Préparer les réceptions en magasin','Au soir du 15 août 2017, les responsables de Favorita doivent anticiper les deux prochains week-ends.',
+'<strong>1 782 séries quotidiennes</strong><p>54 magasins × 33 familles de produits</p><p>Chaque couple demande une prévision par jour, du 16 au 31 août.<br>Au total, nous produisons <b>28 512 prévisions de volume</b>.</p><small>Une livraison tardive peut laisser le rayon vide. Un excès de produits frais peut entraîner des pertes.</small>','Kaggle / Store Sales – Time Series Forecasting')
+slide('Charte','Le QUID fixe les règles du projet','Nous définissons les conditions du choix avant de comparer les modèles.',
+rows([['Question','Quels volumes prévoir par rayon pour les 16 prochains jours ?'],['Univers','Les 1 782 couples connus, avec leurs ventes passées, le calendrier et les promotions prévues.'],['Indicateur','Réduire la RMSLE par rapport à la répétition de la dernière semaine.'],['Décision','Exiger un gain moyen et au moins deux victoires sur trois. À scores proches, privilégier la famille la plus simple.']]),'Charte QUID / Seuil de proximité de 0,002 en validation')
+slide('Données','Une vente nulle reste une observation','Les sept fichiers couvrent les ventes, le test, le format de réponse, les magasins, les transactions, les événements et le pétrole.',
+grid('<h2>3 000 888 lignes de ventes</h2>'+pie(939130,3000888,'Volume nul','Volume positif')+'<p>939 130 lignes à zéro conservées.</p>','<h2>1 218 dates dans le fichier pétrole</h2>'+pie(1175,1218,'Prix renseigné','Prix manquant')+'<p>43 prix absents exclus de l’analyse.</p>')+'<small>Aucun doublon par date, magasin et famille. Les quatre 25 décembre absents restent sans observation.</small>','Historique complet des ventes et fichier oil.csv')
+slide('Distributions','Les grands volumes tirent la moyenne vers le haut','Une ligne de ventes correspond à un magasin, une famille et une date. Le seul prix fourni concerne le baril de pétrole.',
+grid('<h2>Volumes vendus par tranche</h2>'+volumePie()+'<figcaption>Médiane de 11 et moyenne de 357,78. Le logarithme réduit le poids des très grosses ventes.</figcaption>','<h2>Prix du baril de WTI en dollars</h2>'+oil()+'<figcaption>Médiane de 53,19 USD et moyenne de 67,71 USD. Les cours se concentrent autour de 45–55 et 95–105 USD.</figcaption>'),'Ventes complètes et 1 175 prix observés de 2013 à août 2017')
+slide('Corrélations','Le lien entre pétrole et ventes dépend du calcul','La corrélation passe de −0,70 à +0,06 quand on compare chaque jour au même jour de la semaine précédente.',
+grid(matrix('Niveaux quotidiens',[[1,.57,.67,-.70],[.57,1,.19,-.63],[.67,.19,1,-.30],[-.70,-.63,-.30,1]]),matrix('Variations sur sept jours',[[1,.24,.69,.06],[.24,1,.20,.03],[.69,.20,1,.06],[.06,.03,.06,1]]))+'<small>Les cours et les tickets futurs sont inconnus au départ. Nous utilisons les promotions planifiées sans leur attribuer un effet causal.</small>','Corrélations de Pearson / Dates communes par paire, avant le 13 juin 2017')
+slide('Saisonnalité','Le week-end concentre la demande','Le total quotidien moyen passe de 385 767 en 2013 à 790 834 en 2016. Le rythme hebdomadaire reste visible.',
+grid('<h2>Ventes moyennes en milliers par jour</h2>'+bars([610,561,586,499,571,764,816],['Lun','Mar','Mer','Jeu','Ven','Sam','Dim'],850,[5,6]),'<strong>+39,6 %</strong><p>de volume quotidien le week-end par rapport au lundi-vendredi.</p><p>À sept jours, l’autocorrélation atteint <b>0,843</b>.</p>',true)+'<small>Décembre arrive en tête de 2013 à 2016. Son indice moyen atteint 135 pour une référence annuelle de 100.</small>','Réseau Favorita / Du 1er janvier 2013 au 12 juin 2017')
+slide('Préparation','Quelle information connaît-on le 15 août ?','Un modèle commun combine 19 variables pour prévoir directement chacun des 16 jours.',
+rows([['Historique','Sur 56 jours connus, calculer les profils de 4 et 8 semaines, les moyennes récentes, la dispersion et la part de zéros.'],['Calendrier','Repérer le jour, le week-end, les fêtes effectives, les dates de paie et le rang du jour à prévoir.'],['Promotions','Comparer les articles en promotion annoncés au niveau habituel des 28 derniers jours.']])+'<p><b>Exemple de fuite.</b> Pour prévoir le mercredi 30 août, utiliser les ventes du 23 révélerait le futur. Le dernier mercredi connu est le 9 août.</p>','Calcul des variables / Même date de coupure pour toutes les séries')
+function timeline(){
+ const dates=['V1    13 au 28 juin','V2    29 juin au 14 juillet','V3    15 au 30 juillet','Test  31 juillet au 15 août']
+ return svg('Chaque ligne avance de 16 jours. Sept blocs verts pour apprendre et un bloc orange pour évaluer.',
+   dates.map((date,i)=>label(0,24+i*48,date,ink,'start')+
+    Array.from({length:8},(_,k)=>'<rect x="'+(238+27*(i+k))+'" y="'+(5+i*48)+'" width="25" height="25" fill="'+(k===7?'#ef955b':jade)+'"/>').join('')
+   ).join(''),192,540)
+}
+slide('Validation','Chaque fenêtre avance de 16 jours','Les proportions portent sur 128 jours de ventes cibles par fenêtre. Les 56 jours d’historique servent à construire les variables.',
+grid(pie(112,128,'Entraînement','Évaluation',17)+'<p>112 jours pour apprendre<br>16 jours pour évaluer</p><small>199 584 lignes puis 28 512 lignes</small>',
+'<h2>Évaluations locales en 2017</h2><small>Chaque bloc représente 16 jours.</small>'+timeline()+'<p><b>Kaggle</b> &nbsp; 16 au 31 août</p><small>Les ventes de cette période restent inconnues.</small>'),'Trois validations pour choisir, puis un test local pour vérifier')
+slide('Modèles','Deux modèles apprennent à partir des ventes','Nous comparons deux méthodes de référence à une régression linéaire et à des arbres qui se corrigent successivement.',
+rows([['Semaine répétée','Reprendre deux fois les sept derniers jours connus, puis les deux premiers jours.'],['Profil saisonnier','Faire la moyenne des log-volumes des 4 ou 8 derniers jours de semaine comparables.'],['Ridge','Additionner des effets pondérés en limitant les coefficients trop élevés. Deux pénalités testées, 10 et 1 000.'],['Boosting','Ajouter 80 arbres qui corrigent progressivement les erreurs. Chaque arbre compte au maximum 15 ou 31 feuilles.']]),'Quatre approches / Deux familles de modèles appris')
+const scores=[
+['E01','Semaine répétée','0,52076','0,00296','0,61704'],
+['E02','Profil 4 semaines','0,42505','0,00657','0,53977'],
+['E03','Profil 8 semaines','0,42167','0,01853','0,52859'],
+['E04','Ridge 10','0,41052','0,00737','0,49814'],
+['E05','Ridge 1 000','0,40955','0,00761','0,49902'],
+['E06','Boost 15','0,39426','0,00637','0,44629'],
+['E07','Boost 31','0,39456','0,00993','0,44045']]
+slide('Journal d’expérimentation','Sept configurations sur les mêmes périodes','Sept essais sur quatre périodes donnent 28 scores. Seules les trois validations servent au choix.',
+'<table><thead><tr><th>Essai</th><th style="text-align:left">Configuration</th><th>RMSLE moyenne</th><th>Écart type</th><th>Test local</th></tr></thead><tbody>'+scores.map((r,i)=>'<tr class="'+(i===5?'pick':'')+'">'+r.map((v,j)=>'<td '+(j===1?'style="text-align:left"':'')+'>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table><small>Boost 15 a la meilleure moyenne et varie moins que Boost 31. Le journal a été reconstitué à partir des mesures enregistrées.</small>','Journal C3 / Plus la RMSLE est faible, mieux c’est')
+slide('Évaluation','Boost 15 réduit la RMSLE de 24,3 % en validation','La RMSLE compare les logarithmes des volumes augmentés de 1. Elle accepte les zéros et atténue le poids des très gros volumes.',
+grid('<h2>RMSLE moyenne sur trois validations</h2>'+[scores[0],scores[2],scores[4],scores[5]].map(r=>'<div class="bar"><span>'+r[1]+'</span><div><i style="display:block;width:'+Number(r[2].replace(',','.'))/.55*100+'%"></i></div><b>'+r[2]+'</b></div>').join(''),'<strong>−27,7 %</strong><p>de RMSLE sur le test local, de 0,61704 à 0,44629.</p><small>Gain relatif = 1 − erreur du modèle / erreur de référence.</small>',true)+'<small>La baisse porte sur l’erreur logarithmique. Le score officiel Kaggle reste inconnu.</small>','Référence commune / Dernière semaine répétée')
+slide('Diagnostic','Pourquoi garder Boost 15 ?','Boost 31 obtient 0,44045 sur le test local. Revenir sur le choix après ce résultat ferait du test une nouvelle validation.',
+grid('<h2>Ventes quotidiennes du réseau en milliers</h2>'+trend([[886,989,965,728,828,966,1050,797,718,734,651,826,793,866,761,763],[780,712,739,684,802,966,1042,816,727,742,643,905,959,1024,780,700]],'Volumes observés et prévus',600,1100,['31/07','05/08','10/08','15/08'])+'<small><b>● Réel</b> &nbsp; <b style="color:#b64620">● Prévision Boost 15</b></small>','<h2>RMSLE par famille</h2><p><b>1,082</b> pour les fournitures scolaires et de bureau.</p><p><b>0,163</b> pour les fruits et légumes.</p><small>Une moyenne globale masque les rayons qui nécessitent davantage de vigilance.</small>',true),'Test local du 31 juillet au 15 août 2017 / Résidus et erreurs par famille')
+slide('Démonstration','Magasin 44, rayon boissons','Quels jours faut-il vérifier avant de confirmer les réceptions du 16 au 31 août 2017 ?',
+grid('<h2>Volumes quotidiens prévus</h2>'+trend([[8129,6857,8299,11351,11155,7911,7853,8361,7316,9082,12113,12113,7999,7999,8267,7193]],'Prévisions des boissons au magasin 44',6000,13000,['16/08','21/08','26/08','31/08']),'<strong>141 999</strong><p>sur les seize jours.</p><p><b>26 et 27 août</b><br>Environ 12 113 par jour.</p><a href="http://127.0.0.1:8501" target="_blank" rel="noopener">Ouvrir l’application locale ↗</a>',true),'Prévisions historiques / Total calculé avant arrondi')
+slide('Limites','Quelles vérifications avant un usage réel ?','Les performances de juin à août 2017 ne garantissent pas la qualité des prévisions à Noël ou aujourd’hui.',
+rows([['Données récentes','Actualiser les ventes, confirmer le calendrier promotionnel et tester plusieurs saisons.'],['Coûts des erreurs','Comparer les pertes sur produits frais aux ventes manquées. Les volumes seuls ne donnent pas ces coûts.'],['Suivi des rayons','Surveiller les écarts par famille et les changements de comportement. Réévaluer le modèle chaque semaine.'],['Décision humaine','En cas de choc ou de perte durable du gain, suspendre les recommandations et revoir le planning.']]),'Projet de pilote supervisé / Aucun déploiement en production')
+slide('Décision','Les 26 et 27 août','Deux journées à vérifier en priorité pour les boissons du magasin 44.',
+'<p>La prévision aide le responsable à choisir les jours à examiner.<br>Les stocks disponibles, les délais et les livraisons attendues restent indispensables pour décider des quantités.</p><strong>Vos questions ?</strong>','Claudia et Béatrice / ESEO Angers',true)
+const pages=[...deck.children], notes=document.getElementById('notes')
+let index=0
+function move(d){
+ index=Math.max(0,Math.min(pages.length-1,index+d))
+ pages.forEach((s,i)=>s.classList.toggle('active',i===index))
+ document.title=(index+1)+' / 16 — '+pages[index].querySelector('h1').textContent
+}
+function openNotes(){
+ const [name,discours,question]=notesData[index]
+ document.getElementById('speaker').textContent=name
+ document.getElementById('speech').innerHTML='<p>'+discours+'</p><b>Question possible</b><p>'+question+'</p>'
+ notes.showModal()
+}
+document.addEventListener('keydown',e=>{
+ if(notes.open)return
+ if(['ArrowRight','PageDown'].includes(e.key))move(1)
+ if(['ArrowLeft','PageUp'].includes(e.key))move(-1)
+ if(e.key==='Home')move(-16)
+ if(e.key==='End')move(16)
+ if(e.key.toLowerCase()==='n')openNotes()
+})
+move(0)
+</script></body></html>
