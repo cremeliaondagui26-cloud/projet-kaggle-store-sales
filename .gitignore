@@ -2,3 +2,12 @@
 data/
 __pycache__/
 .ipynb_checkpoints/
+
+models/
+submissions/
+reports/figures/demo*.png
+reports/*.csv
+.pytest_cache/
+*.pyc
+MyLittleMLLab/notebooks/EDA_Store_Sales.ipynb
+.chart-data-*/
