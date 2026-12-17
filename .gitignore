@@ -4,13 +4,12 @@ __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 *.egg-info/
-~$*
-MyLittleMLLab/runs/
-backtest_predictions.csv
 models/
 submissions/
 reports/figures/demo*.png
 reports/*.csv
 *.pyc
-MyLittleMLLab/notebooks/EDA_Store_Sales.ipynb
 .chart-data-*/
+.vscode/
+~$*
+/MyLittleMLLab/

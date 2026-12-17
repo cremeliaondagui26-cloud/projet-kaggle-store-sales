@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "MyLittleMLLab/data/ma_competition"
+DATA = ROOT / "data/raw"
 REPORT = ROOT / "reports"
 MODEL = ROOT / "models/final.joblib"
 SUB = ROOT / "submissions/submission.csv"

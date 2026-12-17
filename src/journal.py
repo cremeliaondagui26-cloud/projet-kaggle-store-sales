@@ -12,7 +12,7 @@ from .data import ROOT, DATA, REPORT, SUB, read, validate
 from .forecast import BASE, OPTIONS, ORIGINS, features, holidays
 from .train import choose
 
-RUN = ROOT / "MyLittleMLLab/runs/J6_competition"
+RUN = ROOT / "reports/experiments"
 QUESTIONS = {
     BASE: (
         "Répéter les sept derniers jours",
